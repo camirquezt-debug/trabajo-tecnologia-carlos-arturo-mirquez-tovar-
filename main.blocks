@@ -1,0 +1,13 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="UAH[u+ygHh%g4}tmQ[-]" x="0" y="0"><statement name="HANDLER"><block type="controls_if" id="UUPSs~IMuqg}Vbc[iOn]"><mutation elseif="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="_HWq4E!UT]c6$vpoB/[f"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="mYuN0IHR@~^]r^xuFnRQ"><field name="OP">GT</field><value name="A"><shadow type="math_number" id="F=AM`2oU2TUmq[h^SLpE"><field name="NUM">0</field></shadow><block type="device_temperature" id=":kpeD$Sc=}Va5P3P=*L["></block></value><value name="B"><shadow type="math_number" id="lR9TnBeN`C5;//%cFuy@"><field name="NUM">20</field></shadow></value></block></value><statement name="DO0"><block type="device_pause" id="sVSi0TC/SHM,9,A+d,yi"><value name="pause"><shadow type="timePicker" id="1?1^YSueEiLgZJ*jlcEY"><field name="ms">200</field></shadow></value><next><block type="device_show_leds" id="JdfqW(A:ZoCPupe{W-Zr"><field name="LEDS">`
+        . # . # . 
+        . . . . . 
+        # . . . # 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_pause" id=")ob746lC!QJpGz+hrzf%"><value name="pause"><shadow type="timePicker" id="R,:rx#ch@NY}Z3H=LyGN"><field name="ms">200</field></shadow></value></block></next></block></next></block></statement><value name="IF1"><shadow type="logic_boolean" id="+d|+.~u5Q26th{_goM!?"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="p*?uPu2S4p-S8!IPi#Kr"><field name="OP">GT</field><value name="A"><shadow type="math_number" id="W-F4Izm|95*n]N/a3yTV"><field name="NUM">20</field></shadow></value><value name="B"><shadow type="math_number" id="BOVNXQ+s!Gi6%4WCTZ4S" disabled-reasons="pxt_automatic_disabled"><field name="NUM">20</field></shadow><block type="device_temperature" id="%;qN,BV:Uuf8lZHZ|zot"></block></value></block></value><statement name="DO1"><block type="device_pause" id="E=yq^iTQ.s~:3H_A7X^?"><value name="pause"><shadow type="timePicker" id="c+|}`Oo+_13bgnuE952p"><field name="ms">200</field></shadow></value><next><block type="device_show_leds" id="Wzl682215L``K0HIql;d"><field name="LEDS">`
+        . # . # . 
+        . . . . . 
+        . # # # . 
+        # . . . # 
+        . . . . .
+        `</field><next><block type="device_pause" id="G4hzD9#]Uv{DouJKX.6`"><value name="pause"><shadow type="timePicker" id="AdE(O/}1ao~DTUW/A@=}"><field name="ms">200</field></shadow></value></block></next></block></next></block></statement></block></statement></block></xml>
